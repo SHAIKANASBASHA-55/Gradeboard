@@ -1,0 +1,7 @@
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\controller\GradeController.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\dto\RecordRequest.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\dto\SubjectStatsDto.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\GradeboardApplication.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\model\MarkRecord.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\repository\MarkRecordRepository.java
+C:\Projects\JavaProject\gradeboard\gradeboard-backend\src\main\java\com\gradeboard\service\GradeAggregatorService.java
